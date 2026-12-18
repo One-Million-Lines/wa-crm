@@ -34,3 +34,6 @@ backend/**/__pycache__/
 backend/.env
 backend/.env.*
 prompt.txt
+
+# TypeScript build cache
+*.tsbuildinfo

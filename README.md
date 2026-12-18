@@ -64,7 +64,7 @@ backend/
 ```bash
 git clone <repo-url>
 cd wa-crm
-npm install
+npm ci --include=dev
 python -m venv backend/.venv
 source backend/.venv/bin/activate
 pip install fastapi uvicorn pymongo pydantic "python-jose[cryptography]" bcrypt python-dotenv
