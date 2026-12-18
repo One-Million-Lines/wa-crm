@@ -42,7 +42,7 @@ class GenerativeLLM:
     ``"gemini-1.5-flash"``) are auto-prefixed for litellm.
     """
 
-    DEFAULT_MODEL = "gpt-4o-mini"
+    DEFAULT_MODEL = os.environ.get("DEFAULT_LLM_MODEL", "gpt-6-luna")
 
     def __init__(self, configuration: dict):
 
@@ -232,7 +232,7 @@ class GenerativeLLM:
 
     # keep backward-compat aliases
     def call_openai_tools(self, message_list, tools_list=None,
-                          llm_model="gpt-4o-mini", temperature=0.1,
+                          llm_model="gpt-6-luna", temperature=0.1,
                           response_format="json", retry_count=0,
                           reasoning_effort=None):
         return self.call(message_list, tools_list=tools_list,
